@@ -115,3 +115,7 @@ Edit the folder paths at the beginning of the script and run
 python generate_yolo_annotations.py
 ```
 
+## Author
+
+Olivier Rukundo, Ph.D.
+University of Limerick
