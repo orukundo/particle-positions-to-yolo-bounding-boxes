@@ -9,7 +9,7 @@ The script:
 3. Converts annotations to YOLO format.
 4. Produces verification images with drawn bounding boxes.
 
-@author: Olivier.Rukundo, Ph.D., University of Eastern Finland, July 17, 2026
+@author: Olivier.Rukundo, Ph.D., University of Limerick, July 17, 2026
 """
 
 from pathlib import Path
